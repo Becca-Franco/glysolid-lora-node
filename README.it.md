@@ -160,4 +160,4 @@ Quest'opera (documentazione, foto e istruzioni) è rilasciata con licenza **Crea
 
 Questo è un progetto amatoriale indipendente. Glysolid è un marchio del rispettivo proprietario e questo progetto non è affiliato né approvato da esso. Costruiscilo e usalo a tuo rischio.
 
-Autore: [IL TUO NOME / USERNAME GITHUB]
+Autore: [Angelo S. / Becca-Franco]
