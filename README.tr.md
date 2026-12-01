@@ -160,4 +160,4 @@ Bu çalışma (belgeler, fotoğraflar ve talimatlar) **Creative Commons Atıf-Ay
 
 Bu bağımsız bir hobi projesidir. Glysolid ilgili sahibinin ticari markasıdır ve bu proje onunla bağlantılı değildir, onun tarafından onaylanmamıştır. Kendi sorumluluğunda yap ve kullan.
 
-Yazar: [ADIN / GITHUB KULLANICI ADIN]
+Yazar: [Angelo S. / Becca-Franco]
