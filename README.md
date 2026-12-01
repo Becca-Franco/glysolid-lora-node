@@ -160,4 +160,4 @@ This work (documentation, photos and instructions) is released under **Creative 
 
 This is an independent hobby project. Glysolid is a trademark of its respective owner and this project is not affiliated with or endorsed by it. You build and use it at your own risk.
 
-Author: [YOUR NAME / GITHUB USERNAME]
+Author: [Angelo S. / Becca-Franco]
